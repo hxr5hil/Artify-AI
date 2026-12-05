@@ -31,8 +31,8 @@ This application allows you to stylize images with any artistic style directly i
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/shivbera18/arbitrary-style-transfer.git
-   cd arbitrary-image-stylization-nextjs
+   git clone https://github.com/hxr5hil/Artify-AI.git
+   cd Artify-AI
    ```
 
 2. **Navigate to the app directory**
@@ -57,7 +57,7 @@ This application allows you to stylize images with any artistic style directly i
 ## 📁 Project Structure
 
 ```
-arbitrary-image-stylization-nextjs/
+Artify-AI/
 ├── nextjs-app/              # Main Next.js application
 │   ├── app/                 # Next.js 14 App Router
 │   │   ├── layout.tsx       # Root layout
